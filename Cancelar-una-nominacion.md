@@ -1,0 +1,1 @@
+Si ya no quieres que una nominacion siga la puedes cancelar con los siguientes pasos:
