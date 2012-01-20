@@ -7,4 +7,7 @@ Por ejemplo, puedes crear la nominacion "el mas feo", agregas a varios de tus am
 * [Como termino una nominacion](wiki/Terminar-nominacion)
 * [Como me quito de una nominacion](wiki/Borrarme)
 * [Como cancelo una nominacion](wiki/Cancelar-una-nominacion)
+* [Como voto por un amigo](wiki/Votar)
+* [Como borro a un amigo](wiki/borrar)
+* [Como buscar otras nominaciones](wiki/buscar)
 * [Como invito a mis amigos a ver una nominacion](wiki/Invitar-a-mas-amigos)
