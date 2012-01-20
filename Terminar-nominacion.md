@@ -1,0 +1,1 @@
+Los pasos para terminar nominacion
