@@ -1,0 +1,1 @@
+Para ya no salir en una nominacion
