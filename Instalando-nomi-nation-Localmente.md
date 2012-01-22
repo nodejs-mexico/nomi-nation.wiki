@@ -4,7 +4,7 @@ Para instalar localmente nomi-nation necesitas hacer lo siguiente:
     $ cd nomi-nation
     $ npm install
 
-En caso de que npm install falle hazlo manualmente con esta linea:
+En caso de que `npm install` falle hazlo manualmente con esta linea:
    
     $ npm install express log i18next mongodb connect-mongodb facebook-js mongoose jade
     
