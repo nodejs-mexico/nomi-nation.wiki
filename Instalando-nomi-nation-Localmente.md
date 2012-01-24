@@ -2,7 +2,9 @@ Para instalar localmente nomi-nation necesitas hacer lo siguiente:
 
     $ git clone git://github.com/nodejs-mexico/nomi-nation.git
     $ cd nomi-nation
-    $ npm install
+    $ npm install -d
+
+El "-d" instala todas las dependencias ya que tenemos el package.json y es lo mas recomendable, ya que ahí se especifica las versiones utilizadas.
 
 En caso de que `npm install` falle hazlo manualmente con esta linea:
    
@@ -16,21 +18,24 @@ Y agregar la siguiente linea:
    
     0.0.0.0 nomination.cloudno.de
 
-Una vez hecho esto, abre `server.js` que se encuentra en el directorio raiz y en la linea `64` cambia:
+Una vez hecho esto, abre `server.js` que se encuentra en el directorio raiz y en la linea `33` cambia:
     
-    if (!module.parent) {
-        app.listen(process.env.PORT || 3000);
-        console.log("Express server listening on port %d in %s mode", 
-            app.address().port, app.settings.env);
-    }
+port = 80; //cambiar a puerto deseado
 
-Por: 
+y agrega tu puerto a usar
 
-    if (!module.parent) {
-        app.listen(process.env.PORT || 80); //<-- Exactamente este cambio
-        console.log("Express server listening on port %d in %s mode", 
-            app.address().port, app.settings.env);
-    }
+** Opcionalmente
+También puedes usar tu db local cambiando server.js en la lina 15, poner user/pwd si lo usas y localhost:27017 q es lo usual o el puerto q tu estes usando:
+
+    Db.connect("mongodb://nominator:nominat0r@ds029257.mongolab.com:29257/nomination-sessions", function(err, db) {
+        session_store = new mongoStore({db: db});
+    });
+
+y en la linea 8 de nominator.js
+
+    db = mongoose.connect('mongodb://nominator:nominat0r@ds029257.mongolab.com:29257/nomi-nation');
+
+igual con tu usr/pwd y tu localhost:puerto
   
 Y luego haz:
 
