@@ -1,4 +1,7 @@
 Welcome to the nomi-nation wiki!
+
+<img src="http://nomination.cloudno.de/images/ipn.png" width="240px"/>
+
 Nomina-tion es una aplicacion sencilla para crear nominaciones y agregar a tus amigos de facebook a ella
 Por ejemplo, puedes crear la nominacion "el mas feo", agregas a varios de tus amigos y empiezan a votar para ver quien gana, tus amigos o cualquier persona puede agregar mas personas a la nominacion, solo el que la creo puede terminar la nominacion.
 
